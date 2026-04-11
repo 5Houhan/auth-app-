@@ -8,7 +8,6 @@ import com.authentication.app.Auth_App.helper.UserHelper;
 import com.authentication.app.Auth_App.repositories.UserRepository;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
-import org.hibernate.id.uuid.Helper;
 import org.modelmapper.ModelMapper;
 import org.springframework.stereotype.Service;
 
